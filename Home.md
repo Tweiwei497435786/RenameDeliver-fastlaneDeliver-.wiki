@@ -1,0 +1,2 @@
+Welcome to the RenameDeliver-fastlaneDeliver- wiki!
+使用该脚本可以自动命名市场提供的appstore截图，并且使用fastlane提供的deliver方式上传到app store
